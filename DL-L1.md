@@ -99,6 +99,9 @@ A=format(100 - np.mean(np.abs(outs - labels)) * 100)
 print("Required Accuracy is :")
 print(A)
 ### •	Tensor Graph
+#### To install the tensorflow for windows we will use the command "pip3 install --upgrade tensorflow"
+#### After that in the terminal we will run the command "tensorboard --logdir="./graphs/logistic_reg" and later click on the graph link to view it in a browser
+
  [[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/Tensor%20graph.PNG]]
 
 ### •	Output
