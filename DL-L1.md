@@ -20,7 +20,7 @@ Let’s consider a set with brain tumor as training data and use it as the input
 
 ## Approaches/Methods
 #### Sigmoid Function in the logistic regression is defined as mapping between inputs to predicated outputs.
- [[]]
+ [[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/d1.PNG]]
 #### X is independent variables
 #### Y_Predicted is target
 
@@ -100,9 +100,10 @@ print("Required Accuracy is :")
 print(A)
 
 ### •	Output
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/For%200.0001.PNG]]
  
 ### •	Tensor Graph
- 
+ [[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/Tensor%20graph.PNG]]
 
 #### If the learning rate is 0.0001 the accuracy is 75.93732625269537  and if it is learning rate is 0.001 the accuracy is 37.25834821372352
 #### If range is 200 then accuracy is 75.93732625269537 and If 450 then accuracy is 37.25834821372352
@@ -110,8 +111,7 @@ print(A)
 
 
 ## Conclusion:
-### •	As the Learning rate increases the Accuracy also gets decreases 
-So Learning rate and  Accuracy are inversely proportional
+### •	As the Learning rate increases the Accuracy also gets decreases. So, Learning rate and  Accuracy are inversely proportional
 ### •	As the Range increases the Accuracy gets decreased
 
 ## References:
