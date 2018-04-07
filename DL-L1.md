@@ -15,9 +15,9 @@ For instance, for a given x if f(x)>threshold classify it to be 1 else classify 
 Let’s consider a set with brain tumor as training data and use it as the input and to figure out the result either be a benine or malignant tumor. Hence the result will be 1 or 0.
 
 
-Approaches/Methods
-Sigmoid Function in the logistic regression is defined as mapping between inputs to predicated outputs.
- 
+### Approaches/Methods
+### ### ### ### Sigmoid Function in the logistic regression is defined as mapping between inputs to predicated outputs.
+ [[]]
 X is independent variables
 Y_Predicted is target
 
