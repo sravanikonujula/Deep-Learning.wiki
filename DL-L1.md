@@ -98,13 +98,13 @@ outs = pred1(data, parameters) #Calling the function
 A=format(100 - np.mean(np.abs(outs - labels)) * 100)
 print("Required Accuracy is :")
 print(A)
-
-### •	Output
-[[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/For%200.0001.PNG]]
- 
 ### •	Tensor Graph
  [[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/Tensor%20graph.PNG]]
 
+### •	Output
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/For%200.0001.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/Document/for%200.001.PNG]]
+ 
 #### If the learning rate is 0.0001 the accuracy is 75.93732625269537  and if it is learning rate is 0.001 the accuracy is 37.25834821372352
 #### If range is 200 then accuracy is 75.93732625269537 and If 450 then accuracy is 37.25834821372352
 
