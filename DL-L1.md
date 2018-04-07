@@ -111,11 +111,11 @@ print(A)
 
 
 ## Conclusion:
-### •	As the Learning rate increases the Accuracy also gets decreases. So, Learning rate and  Accuracy are inversely proportional
-### •	As the Range increases the Accuracy gets decreased
+#### •	As the Learning rate increases the Accuracy also gets decreases. So, Learning rate and  Accuracy are inversely proportional
+#### •	As the Range increases the Accuracy gets decreased
 
 ## References:
-### https://www.statisticssolutions.com/what-is-logistic-regression/
+#### https://www.statisticssolutions.com/what-is-logistic-regression/
 
 
 
