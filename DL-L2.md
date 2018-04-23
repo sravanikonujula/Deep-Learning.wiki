@@ -3,7 +3,7 @@
 ## class id:- 23
 
 ### Introduction 
-#### The main aim of this task is to implement text classification using the CNN with different data
+### The main aim of this task is to implement text classification using the CNN with different data
 
 ### Objectives
 
