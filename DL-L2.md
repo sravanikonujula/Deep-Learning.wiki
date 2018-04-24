@@ -27,7 +27,7 @@
 #### Fully-Connected Layer
 ##### This have full of connections with complete activations with prior layers and that is done with matrix multiplications
 
-#### Workflow
+### Workflow
 ##### o	Required libraries are to be imported such as Numpy, Pandas, text CNN
 ##### o	Parameters are considered for Data, Model and Training
 ##### o	Data to be used for pre-processing
@@ -43,29 +43,40 @@
 ##### o	Epoch number of operations 
 ##### o	Tensor Boards graphs are displayed 
 
-#### Datasets
+### Datasets
 ##### o	Consumer complaints dataset with total number of 11 classes.
 
-#### Parameters
-[[]]
+### Parameters
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-TF%20GPH1.PNG]]
  
-#### Configuration
+### Configuration
 ##### Pycharm
 ##### Python: 2.7.13
 ##### Tensor Flow
 
-#### Evaluation & Discussion
+### Evaluation & Discussion
 #### o	Code snippet
+##### Text_CNN
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-Txt1.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-Txt2.PNG]]
+##### Train data
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-Tr1.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-Tr2.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-Tr3.PNG]]
 #### o	Output
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-output%20screen2.PNG]]
 #### o	Tensor flow graph
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-TF%20chart.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-TF%20GPH1.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-TF%20GPH2.PNG]]
 
-#### Conclusion
+### Conclusion
 ##### By using tensor flow the code both deploy and debug has done.
 ##### By CNN increment of accuracy got satisfied.
 ##### There is a chance of increment in both accuracy and complexity if we use RNN’s and LSTM’s
 
-#### References
-#####http://cs231n.github.io/convolutional-networks/
+### References
+##### http://cs231n.github.io/convolutional-networks/
 
 
 
