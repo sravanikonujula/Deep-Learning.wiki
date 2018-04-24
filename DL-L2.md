@@ -47,7 +47,7 @@
 ##### o	Consumer complaints dataset with total number of 11 classes.
 
 ### Parameters
-[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-TF%20GPH1.PNG]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/L2-output%20screen1.PNG]]
  
 ### Configuration
 ##### Pycharm
