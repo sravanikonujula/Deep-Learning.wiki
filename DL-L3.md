@@ -10,12 +10,11 @@
 ### CNN
 ### RNN
 #### Recurrent neural networks address this issue. They are networks with loops in them, allowing information to persist.
-[[]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/RNN1.PNG]]
 ### LSTM
 #### Long Short Term Memory networks – usually just called “LSTMs” – are a special kind of RNN, helps to learn long-term dependencie used to solve a large variety of problems, and are now widely used.
-
 #### LSTMs are explicitly designed to avoid the long-term dependency problem. All recurrent neural networks have the form of a chain of repeating modules of neural network. In standard RNNs, this repeating module will have a very simple structure, such as a single tanh layer.
-[[]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/LSTM.PNG]]
 ### Objectives
 #### To compare the accuracy results between RNN, CNN, LSTM. 
 
