@@ -34,13 +34,13 @@
 
 ### Parameters
 #### For CNN
-[[]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/CNN-parameeters.PNG]]
  
 #### For RNN
- [[]]
+ [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/RNN-output.PNG]]
 
 #### For LSTM
- [[]]
+ [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/LSTM-parameters.PNG]]
 
 ### Configuration
 #### Pycharm
@@ -50,13 +50,13 @@
 
 ### Evaluation & Discussion
 #### Output for LSTM
-[[]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/LSTM-Output.PNG]]
 
 #### Output for RNN
-[[]]
+[[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/RNN-output.PNG]]
  
 #### Output for CNN
- [[]]
+ [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/CNN-output.PNG]]
 
 ### Conclusion
 #### From the above screenshots we can observe that CNN performance is too good compared than the other too. So, CNN is best and Later LSTM compared to RNN. The ranking will be CNN, LSTM, RNN.
