@@ -50,7 +50,7 @@
 [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/CNN-parameeters.PNG]]
  
 #### For RNN
- [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/RNN-output.PNG]]
+ [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/RNN-parameters.PNG]]
 
 #### For LSTM
  [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/LSTM-parameters.PNG]]
