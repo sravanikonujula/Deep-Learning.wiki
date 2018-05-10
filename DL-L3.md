@@ -8,6 +8,12 @@
 
 #### The main aim is to implement the text classification using CNN model, RNN model, LSTM model with new data set and compared results obtained.
 ### CNN
+#### Convolutional Neural Networks are identical to Neural networks which are inclusive of neurons with measurable weight and bias.
+##### This consists of layers
+##### o	Convolutional Layer
+##### o	Pooling Layer 
+##### o	Fully-Connected Layer
+
 ### RNN
 #### Recurrent neural networks address this issue. They are networks with loops in them, allowing information to persist.
 [[https://github.com/sravanikonujula/Deep-Learning/blob/master/DL-Lab3/Documentation/RNN1.PNG]]
